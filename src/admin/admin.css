@@ -1,0 +1,530 @@
+/* =========================
+   Base Layout
+   ========================= */
+
+.admin-container {
+  height: 100vh;
+  background: #f4f6f8;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.admin-header {
+  background: #343a40;
+  color: white;
+  padding: 14px 24px;
+  font-size: 20px;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hamburger {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  display: none;
+}
+
+.logout-btn {
+  background: #dc3545;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.logout-btn:hover {
+  background: #c82333;
+}
+
+.admin-body {
+  display: flex;
+  height: calc(100vh - 60px);
+}
+
+.admin-sidebar {
+  width: 230px;
+  background: #ffffff;
+  box-shadow: 2px 0 6px rgba(0,0,0,0.1);
+  padding-top: 20px;
+}
+
+.admin-sidebar a {
+  display: block;
+  padding: 14px 20px;
+  color: #333;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.admin-sidebar a:hover {
+  background: #f1f1f1;
+}
+
+.admin-sidebar a.active {
+  background: #343a40;
+  color: white;
+}
+
+.admin-content {
+  flex: 1;
+  padding: 40px;
+}
+
+.admin-content h3 {
+  margin-bottom: 20px;
+}
+
+
+/* =========================
+   Admin Tables
+   ========================= */
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eaeaea;
+  text-align: left;
+}
+
+.admin-table th {
+  background: #f8f9fa;
+  font-weight: 600;
+}
+
+.admin-table select {
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid #dcdcdc;
+}
+
+/* =========================
+   Badges
+   ========================= */
+
+.badge {
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge-warning {
+  background: #ffc107;
+  color: #212529;
+}
+
+.badge-success {
+  background: #28a745;
+  color: #ffffff;
+}
+
+/* =========================
+   Buttons (Standardized)
+   ========================= */
+
+.btn {
+  padding: 8px 16px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-primary {
+  background: #007bff;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: #0056b3;
+}
+
+.btn-secondary {
+  background: #6c757d;
+  color: #ffffff;
+}
+
+.btn-secondary:hover {
+  background: #545b62;
+}
+
+.btn-danger {
+  background: #dc3545;
+  color: #ffffff;
+}
+
+.btn-danger:hover {
+  background: #c82333;
+}
+
+.btn-sm {
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+/* =========================
+   Admin Dashboard KPIs
+   ========================= */
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.kpi-card {
+  padding: 25px;
+  border-radius: 6px;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.kpi-value {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.kpi-title {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* KPI color variants */
+
+.kpi-primary {
+  background: #007bff;
+}
+
+.kpi-warning {
+  background: #ffc107;
+  color: #212529;
+}
+
+.kpi-info {
+  background: #17a2b8;
+}
+
+.kpi-success {
+  background: #28a745;
+}
+
+.kpi-secondary {
+  background: #6c757d;
+}
+
+.kpi-dark {
+  background: #343a40;
+}
+
+
+/* =========================
+   Admin Requests Table
+   ========================= */
+
+.table-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.admin-table th {
+  background: #f1f3f5;
+  text-align: left;
+  padding: 12px;
+  font-weight: 600;
+}
+
+.admin-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.btn-sm {
+  padding: 6px 10px;
+  font-size: 12px;
+  border-radius: 4px;
+  margin-right: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge-high {
+  background: #dc3545;
+  color: white;
+}
+
+.badge-medium {
+  background: #ffc107;
+  color: #212529;
+}
+
+.badge-low {
+  background: #28a745;
+  color: white;
+}
+
+.status.pending {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.status.assigned {
+  color: #17a2b8;
+  font-weight: 600;
+}
+
+.status.completed {
+  color: #28a745;
+  font-weight: 600;
+}
+
+
+
+/* =========================
+   Assign Work Order
+   ========================= */
+
+.form-card {
+  background: #ffffff;
+  padding: 30px;
+  max-width: 700px;
+  width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  box-sizing: border-box;
+}
+
+.form-card label {
+  display: block;
+  font-weight: 600;
+  margin: 14px 0 6px;
+}
+
+.form-card input,
+.form-card select,
+.form-card textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #dcdcdc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.form-card textarea {
+  resize: vertical;
+}
+
+.message {
+  color: #28a745;
+  text-align: center;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.error {
+  color: #dc3545;
+  text-align: center;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+/* =========================
+   Responsive Design
+   ========================= */
+
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .admin-sidebar {
+    position: fixed;
+    top: 60px;
+    left: -230px;
+    width: 230px;
+    height: calc(100vh - 60px);
+    transition: left 0.3s;
+    z-index: 1000;
+  }
+
+  .admin-sidebar.open {
+    left: 0;
+  }
+
+  .admin-content {
+    padding: 20px;
+  }
+
+  .form-card, .admin-card {
+    max-width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+}
+
+/* =========================
+   Buttons
+   ========================= */
+
+.btn-primary {
+  background: #dc3545;
+  color: #ffffff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #c82333;
+}
+
+.btn-secondary {
+  background: #6c757d;
+  color: #ffffff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* =========================
+   Grid Helpers
+   ========================= */
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 20px;
+}
+
+/* =========================
+   Admin Forms
+   ========================= */
+
+.admin-form {
+  background: #ffffff;
+  padding: 30px;
+  max-width: 1000px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.admin-form label {
+  display: block;
+  font-weight: 600;
+  margin: 12px 0 6px;
+}
+
+.admin-form input,
+.admin-form select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #dcdcdc;
+}
+
+.btn-row {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+/* =========================
+   Admin Cards
+   ========================= */
+
+.admin-card {
+  background: #ffffff;
+  padding: 25px;
+  max-width: 100%;
+  width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  box-sizing: border-box;
+}
+
+/* =========================
+   Form Groups
+   ========================= */
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #dcdcdc;
+}
+
+.form-group input:focus {
+  border-color: #dc3545;
+  outline: none;
+}
+
+/* =========================
+   Search Row
+   ========================= */
+
+.search-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.search-row input {
+  width: 200px;
+  padding: 8px;
+}
+
+
