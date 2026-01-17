@@ -1,3 +1,20 @@
+# OSMS Frontend (Dockerized)
+
+This is the frontend of the **OSMS (Online Service Management System)** built using **React** and containerized using **Docker**.  
+The application can be run locally using Docker and exposed publicly using **ngrok** for demo purposes.
+
+---
+
+## 🚀 Tech Stack
+- React (Create React App)
+- JavaScript
+- Docker
+- ngrok (for temporary public access)
+
+---
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).

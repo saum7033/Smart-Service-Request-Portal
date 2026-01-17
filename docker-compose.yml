@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  frontend:
+    build: .
+    ports:
+      - "3000:80"
+
+  ngrok:
+    image: wernight/ngrok
+    depends_on:
+      - frontend
+    command: ngrok http frontend:80
+    ports:
+      - "4040:4040"
